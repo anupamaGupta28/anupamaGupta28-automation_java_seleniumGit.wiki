@@ -1,7 +1,5 @@
 Welcome to my anupamaGupta28-automation_java_seleniumGit wiki!
 
-ChatGPT said:
-
 The Journey of Arya: From Fear to learning Java programming
 
 She sat in front of her laptop day and night, staring at the blinking cursor on her screen. "Where do I even start?" she thought. Java seemed like a giant mountain, and she felt like a tiny ant trying to climb it.
